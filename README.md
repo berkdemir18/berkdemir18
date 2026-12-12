@@ -1,51 +1,21 @@
-<p align="center">
-<img src="assets/v7/banner.webp" width="98.6%" alt="berk — Kod yazmıyorum, yazdırıyorum.">
-</p>
+![Berk Demir — Gün batımında İstanbul Boğazı](./assets/bogaz.svg)
 
-<p align="center">
-<a href="https://berkdemir18.github.io/berkos/"><img src="assets/v7/hero-berkos.webp" width="98.6%" alt="BerkOS — Google TV için sakin bir ana ekran"></a>
-</p>
+Google TV’yi açınca önce bugünün maçlarını görmek istedim. **[BerkOS](https://berkdemir18.github.io/BerkOS/)** böyle başladı. Şimdi aynı ekranda hava durumunu ve kaldığım diziyi de görüyorum. Televizyon boşta kalınca da tablolar dönüyor.
 
-<p align="center">
-<img src="assets/v7/h-isler.webp" width="98.6%" alt="01 — işler">
-</p>
+Projelerimin çoğu böyle başlıyor. Fikri ben tarif ediyorum, kodu yapay zekâ ajanları yazıyor. Ben de günlük hayatta kullanıp neyin değişmesi gerektiğine karar veriyorum.
 
-<p align="center">
-<a href="https://github.com/berkdemir18/DemirTube"><img src="assets/v7/p-demirtube.webp" width="49%" alt="DemirTube"></a>
-<a href="https://berkdemir18.github.io/agents-sync/"><img src="assets/v7/p-agents-sync.webp" width="49%" alt="agents-sync"></a>
-</p>
+### Masaüstümde
 
-<p align="center">
-<a href="https://berkdemir18.github.io/File-Finder/"><img src="assets/v7/p-file-finder.webp" width="49%" alt="File Finder"></a>
-<a href="https://berkdemir18.github.io/Ajanda/"><img src="assets/v7/p-ajanda.webp" width="49%" alt="Ajanda"></a>
-</p>
+- **[Demir Drop](https://github.com/berkdemir18/Demir-Drop)** · iPhone ile Windows arasında aynı Wi-Fi üzerinden dosya ve metin gönderiyorum.
+- **[File Finder](https://github.com/berkdemir18/File-Finder)** · `Ctrl + Space` ile dosya arayıp klavyeden elimi çekmeden açıyorum.
+- **[Kokpit](https://github.com/berkdemir18/Kokpit)** · Notlarımı, hedeflerimi ve hangi dizinin kaçıncı bölümünde kaldığımı tek yerde tutuyorum.
 
-<p align="center">
-<img src="assets/v7/h-kucukler.webp" width="98.6%" alt="02 — küçükler">
-</p>
+### Merak edip denediklerim
 
-<p align="center">
-<a href="https://berkdemir18.github.io/kukreme/"><img src="assets/v7/s-kukreme.webp" width="49%" alt="Kükreme"></a>
-<a href="https://berkdemir18.github.io/akilli-urun-siralama/"><img src="assets/v7/s-akilli-urun.webp" width="49%" alt="Akıllı Ürün Sıralama"></a>
-</p>
+**[DemirTube](https://github.com/berkdemir18/DemirTube)**  
+YouTube’da hangi videoları gerçekten izliyorum? İzleme geçmişimi cihazımda analiz edip ilgimi çeken konuları ve kanalları gösteriyor.
 
-<p align="center">
-<a href="https://github.com/berkdemir18/Kokpit"><img src="assets/v7/s-kokpit.webp" width="49%" alt="Kokpit"></a>
-<a href="https://github.com/berkdemir18/ilerleme"><img src="assets/v7/s-ilerleme.webp" width="49%" alt="İlerleme"></a>
-</p>
+**[Kükreme](https://github.com/berkdemir18/kukreme)**  
+Tesla’nın gazına basınca nasıl bir motor sesi duyardım? Tarayıcıda çalışan bu deney, hızlanıp yavaşladıkça gerçek motor kayıtlarını farklı devirlerde çalıyor.
 
-<p align="center">
-<img src="assets/v7/h-surec.webp" width="98.6%" alt="03 — süreç">
-</p>
-
-<p align="center">
-<img src="assets/v7/surec.webp" width="98.6%" alt="Fikir, tarif, ajan yazar, dene ve tara, ship">
-</p>
-
-<p align="center">
-<img src="assets/v7/rakam.webp" width="98.6%" alt="9 proje, 13 sürüm, 63 commit, 0 satır elle kod">
-</p>
-
-<p align="center">
-<img src="assets/v7/son.webp" width="98.6%" alt="oturum kapandı. yeni proje gelince tekrar bağlanır.">
-</p>
+[Diğer projelerime göz at →](https://github.com/berkdemir18?tab=repositories)
