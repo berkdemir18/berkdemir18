@@ -1,15 +1,10 @@
-![Berk Demir · 18](./assets/forma.svg)
+![Berk · berkdemir18 · projeler](./assets/terminal.svg)
 
-Selam, ben Berk 👋
+[`BerkOS/`](https://github.com/berkdemir18/BerkOS)　Google TV için maç takvimli ana ekran  
+[`DemirTube/`](https://github.com/berkdemir18/DemirTube)　YouTube izleme geçmişini analiz eden Chrome eklentisi  
+[`Demir-Drop/`](https://github.com/berkdemir18/Demir-Drop)　iPhone ve Windows arasında kablosuz dosya aktarımı  
+[`Kokpit/`](https://github.com/berkdemir18/Kokpit)　Notlar, hedefler ve dizi takibi için masaüstü uygulaması  
+[`agents-sync/`](https://github.com/berkdemir18/agents-sync)　AI ajanlarının talimatlarındaki bozuk dosya yollarını bulan araç  
+[`kukreme/`](https://github.com/berkdemir18/kukreme)　Tesla için hıza göre değişen motor sesi
 
-Yapay zekâyla uğraşmayı seviyorum. Burada da günlük hayatta işime yarayan uygulamaları ve merak edip denediğim şeyleri paylaşıyorum.
-
-### Projeler
-
-- **[BerkOS](https://github.com/berkdemir18/BerkOS)** · Google TV için günün maçlarını da gösteren sade bir ana ekran.
-- **[DemirTube](https://github.com/berkdemir18/DemirTube)** · YouTube’da en çok hangi konuları izlediğini gösteren Chrome eklentisi.
-- **[Demir Drop](https://github.com/berkdemir18/Demir-Drop)** · iPhone ve Windows arasında kablosuz dosya aktarımı.
-- **[Kokpit](https://github.com/berkdemir18/Kokpit)** · Notlar, hedefler ve dizi takibi için masaüstü uygulaması.
-- **[Kükreme](https://github.com/berkdemir18/kukreme)** · Tesla için hızlanıp yavaşladıkça değişen motor sesi.
-
-[Tüm projeler →](https://github.com/berkdemir18?tab=repositories)
+[`$ ls -a` Tüm projeler ↗](https://github.com/berkdemir18?tab=repositories)
