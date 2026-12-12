@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264">
+<title>Berk Demir · 18</title>
+<defs>
+<pattern id="field" width="84" height="84" patternUnits="userSpaceOnUse"><rect width="42" height="84" fill="#fff" opacity=".018"/></pattern>
+<pattern id="stripes" width="70" height="1" patternUnits="userSpaceOnUse" x="-35"><rect width="70" height="1" fill="#f4f3eb"/><rect x="18" width="34" height="1" fill="#171719"/></pattern>
+</defs>
+<rect width="1200" height="264" fill="#111113"/>
+<rect width="1200" height="264" fill="url(#field)"/>
+<g fill="none" stroke="#39393b" stroke-width="2">
+<path d="M728 0V264M1200 20H1058V244H1200M1200 78H1140V186H1200"/>
+<circle cx="728" cy="132" r="87"/><path d="M1058 60Q980 132 1058 204"/>
+</g>
+<g transform="translate(926 123) scale(.91) rotate(10)">
+<path fill="#050505" d="M-93-73L-28-101H28L93-73L125-12L79 8L69-10V118H-69V-10L-79 8L-125-12Z" transform="translate(6 7)"/>
+<path fill="url(#stripes)" stroke="#faf9f0" stroke-width="3" d="M-93-73L-28-101H28L93-73L125-12L79 8L69-10V118H-69V-10L-79 8L-125-12Z"/>
+<path fill="#18181a" d="M-93-73L-71-83L-69-10L-79 8L-125-12ZM93-73L71-83L69-10L79 8L125-12Z"/>
+<path d="M-122-19L-76 1M122-19L76 1" stroke="#f4f3eb" stroke-width="5"/>
+<path d="M-29-101Q0-68 29-101Z" fill="#111113" stroke="#111113" stroke-width="6"/>
+<path d="M-70-46H70V77H-70Z" fill="#f4f3eb"/>
+<path fill="#151518" fill-rule="evenodd" d="M-48-17L-31-34H-10V64H-32V-9L-48 5ZM6-23L17-34H47L58-23V6L49 14L58 22V53L47 64H17L6 53V22L15 14L6 6ZM26-16V5H38V-16ZM26 23V46H38V23Z"/>
+<path d="M-69 108H69" stroke="#d43d41" stroke-width="5"/>
+</g>
+<g transform="translate(62 0) skewX(-9)" fill="#f6f5ef">
+<text x="13" y="160" font-family="Arial, Liberation Sans, sans-serif" font-weight="bold" font-size="100" letter-spacing="-6">Berk Demir</text>
+<path d="M24 189H107" stroke="#e74b50" stroke-width="7"/>
+</g>
+<g stroke="#88888b" stroke-width="4" fill="none"><circle cx="614" cy="182" r="9"/><circle cx="737" cy="91" r="9"/><path d="M646 91l15 15m0-15l-15 15M741 167l15 15m0-15l-15 15"/></g>
+<path d="M636 177Q708 160 729 113" stroke="#e74b50" stroke-width="3" stroke-dasharray="7 6" fill="none"/><path d="M716 116L731 107L732 125" stroke="#e74b50" stroke-width="3" fill="none"/>
+</svg>
